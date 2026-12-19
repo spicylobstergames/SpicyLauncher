@@ -1128,7 +1128,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2023-12-30T09:54:28Z",
         "updated_at": "2023-12-30T09:54:28Z",
         "browser_download_url": "https://github.com/spicylobstergames/astratomic/releases/download/v0.0.1/astratomic-v0.0.1-x86_64-pc-windows-msvc.zip.sha256"
