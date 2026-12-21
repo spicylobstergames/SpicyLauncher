@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 22,
+        "download_count": 23,
         "created_at": "2023-01-31T00:40:44Z",
         "updated_at": "2023-01-31T00:40:44Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.3.0/punchy-v0.3.0-aarch64-apple-darwin.tar.gz.sha256"
@@ -140,7 +140,7 @@
         "state": "uploaded",
         "size": 54690985,
         "digest": null,
-        "download_count": 28,
+        "download_count": 29,
         "created_at": "2023-01-31T00:40:45Z",
         "updated_at": "2023-01-31T00:40:48Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.3.0/punchy-v0.3.0-x86_64-apple-darwin.tar.gz"
@@ -176,7 +176,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 29,
+        "download_count": 30,
         "created_at": "2023-01-31T00:40:49Z",
         "updated_at": "2023-01-31T00:40:49Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.3.0/punchy-v0.3.0-x86_64-apple-darwin.tar.gz.sha256"
@@ -212,7 +212,7 @@
         "state": "uploaded",
         "size": 51464624,
         "digest": null,
-        "download_count": 170,
+        "download_count": 171,
         "created_at": "2023-01-31T00:40:50Z",
         "updated_at": "2023-01-31T00:40:53Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.3.0/punchy-v0.3.0-x86_64-pc-windows-msvc.zip"
@@ -284,7 +284,7 @@
         "state": "uploaded",
         "size": 58519429,
         "digest": null,
-        "download_count": 85,
+        "download_count": 86,
         "created_at": "2023-01-31T00:40:54Z",
         "updated_at": "2023-01-31T00:40:58Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.3.0/punchy-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -448,7 +448,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 21,
+        "download_count": 22,
         "created_at": "2022-12-06T00:15:17Z",
         "updated_at": "2022-12-06T00:15:18Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.1/punchy-v0.2.1-aarch64-apple-darwin.tar.gz.sha256"
@@ -520,7 +520,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 21,
+        "download_count": 22,
         "created_at": "2022-12-06T00:15:22Z",
         "updated_at": "2022-12-06T00:15:22Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.1/punchy-v0.2.1-x86_64-apple-darwin.tar.gz.sha256"
@@ -628,7 +628,7 @@
         "state": "uploaded",
         "size": 57410400,
         "digest": null,
-        "download_count": 35,
+        "download_count": 36,
         "created_at": "2022-12-06T00:16:28Z",
         "updated_at": "2022-12-06T00:16:30Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.1/punchy-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
@@ -664,7 +664,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 34,
+        "download_count": 35,
         "created_at": "2022-12-06T00:16:31Z",
         "updated_at": "2022-12-06T00:16:31Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.1/punchy-v0.2.1-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -780,7 +780,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 19,
+        "download_count": 20,
         "created_at": "2022-11-26T22:32:38Z",
         "updated_at": "2022-11-26T22:32:38Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.0/punchy-v0.2.0-aarch64-apple-darwin.tar.gz.sha256"
@@ -816,7 +816,7 @@
         "state": "uploaded",
         "size": 53634693,
         "digest": null,
-        "download_count": 10,
+        "download_count": 11,
         "created_at": "2022-11-26T22:32:39Z",
         "updated_at": "2022-11-26T22:32:40Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.0/punchy-v0.2.0-x86_64-apple-darwin.tar.gz"
@@ -852,7 +852,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 20,
+        "download_count": 21,
         "created_at": "2022-11-26T22:32:41Z",
         "updated_at": "2022-11-26T22:32:41Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.0/punchy-v0.2.0-x86_64-apple-darwin.tar.gz.sha256"
@@ -888,7 +888,7 @@
         "state": "uploaded",
         "size": 50620344,
         "digest": null,
-        "download_count": 10,
+        "download_count": 11,
         "created_at": "2022-11-26T22:32:41Z",
         "updated_at": "2022-11-26T22:32:43Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.0/punchy-v0.2.0-x86_64-pc-windows-msvc.zip"
@@ -996,7 +996,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 20,
+        "download_count": 21,
         "created_at": "2022-11-26T22:32:46Z",
         "updated_at": "2022-11-26T22:32:46Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.2.0/punchy-v0.2.0-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1232,7 +1232,7 @@
         "state": "uploaded",
         "size": 50306254,
         "digest": null,
-        "download_count": 16,
+        "download_count": 17,
         "created_at": "2022-10-11T10:16:02Z",
         "updated_at": "2022-10-11T10:16:03Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.1.0/punchy-v0.1.0-x86_64-pc-windows-msvc.zip"
@@ -1268,7 +1268,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 21,
+        "download_count": 22,
         "created_at": "2022-10-11T10:16:04Z",
         "updated_at": "2022-10-11T10:16:04Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.1.0/punchy-v0.1.0-x86_64-pc-windows-msvc.zip.sha256"
@@ -1340,7 +1340,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 21,
+        "download_count": 22,
         "created_at": "2022-10-11T10:16:06Z",
         "updated_at": "2022-10-11T10:16:07Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.1.0/punchy-v0.1.0-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1468,7 +1468,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 8,
+        "download_count": 9,
         "created_at": "2022-08-29T22:33:35Z",
         "updated_at": "2022-08-29T22:33:36Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.4/punchy-v0.0.4-aarch64-apple-darwin.tar.gz.sha256"
@@ -1612,7 +1612,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2022-08-29T22:33:45Z",
         "updated_at": "2022-08-29T22:33:45Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.4/punchy-v0.0.4-x86_64-pc-windows-msvc.zip.sha256"
@@ -1648,7 +1648,7 @@
         "state": "uploaded",
         "size": 39347481,
         "digest": null,
-        "download_count": 17,
+        "download_count": 18,
         "created_at": "2022-08-29T22:33:46Z",
         "updated_at": "2022-08-29T22:33:49Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.4/punchy-v0.0.4-x86_64-unknown-linux-gnu.tar.gz"
@@ -1776,7 +1776,7 @@
         "state": "uploaded",
         "size": 15679041,
         "digest": null,
-        "download_count": 15,
+        "download_count": 16,
         "created_at": "2022-07-28T18:09:13Z",
         "updated_at": "2022-07-28T18:09:14Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.3/punchy-v0.0.3-aarch64-apple-darwin.tar.gz"
@@ -1812,7 +1812,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2022-07-28T18:09:14Z",
         "updated_at": "2022-07-28T18:09:14Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.3/punchy-v0.0.3-aarch64-apple-darwin.tar.gz.sha256"
@@ -1848,7 +1848,7 @@
         "state": "uploaded",
         "size": 16293133,
         "digest": null,
-        "download_count": 12,
+        "download_count": 13,
         "created_at": "2022-07-28T18:09:15Z",
         "updated_at": "2022-07-28T18:09:16Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.3/punchy-v0.0.3-x86_64-apple-darwin.tar.gz"
@@ -1884,7 +1884,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2022-07-28T18:09:16Z",
         "updated_at": "2022-07-28T18:09:17Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.3/punchy-v0.0.3-x86_64-apple-darwin.tar.gz.sha256"
@@ -1920,7 +1920,7 @@
         "state": "uploaded",
         "size": 15375825,
         "digest": null,
-        "download_count": 23,
+        "download_count": 24,
         "created_at": "2022-07-28T18:09:17Z",
         "updated_at": "2022-07-28T18:09:18Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.3/punchy-v0.0.3-x86_64-pc-windows-msvc.zip"
@@ -2028,7 +2028,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 8,
+        "download_count": 9,
         "created_at": "2022-07-28T18:09:20Z",
         "updated_at": "2022-07-28T18:09:20Z",
         "browser_download_url": "https://github.com/fishfolk/punchy/releases/download/v0.0.3/punchy-v0.0.3-x86_64-unknown-linux-gnu.tar.gz.sha256"
