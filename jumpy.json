@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 33,
+        "download_count": 34,
         "created_at": "2024-09-11T23:09:10Z",
         "updated_at": "2024-09-11T23:09:11Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.12.2/jumpy-v0.12.2-aarch64-apple-darwin.tar.gz.sha256"
@@ -176,7 +176,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 32,
+        "download_count": 33,
         "created_at": "2024-09-11T23:09:08Z",
         "updated_at": "2024-09-11T23:09:08Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.12.2/jumpy-v0.12.2-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -356,7 +356,7 @@
         "state": "uploaded",
         "size": 38334328,
         "digest": null,
-        "download_count": 192,
+        "download_count": 193,
         "created_at": "2024-09-11T23:09:01Z",
         "updated_at": "2024-09-11T23:09:03Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.12.2/jumpy-v0.12.2-x86_64-unknown-linux-gnu.tar.gz"
@@ -519,7 +519,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 15,
+        "download_count": 16,
         "created_at": "2024-05-18T20:36:30Z",
         "updated_at": "2024-05-18T20:36:30Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.12.1/jumpy-v0.12.1-aarch64-apple-darwin.tar.gz.sha256"
@@ -591,7 +591,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 16,
+        "download_count": 17,
         "created_at": "2024-05-18T20:36:28Z",
         "updated_at": "2024-05-18T20:36:29Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.12.1/jumpy-v0.12.1-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -934,7 +934,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 13,
+        "download_count": 14,
         "created_at": "2024-04-22T06:31:17Z",
         "updated_at": "2024-04-22T06:31:17Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.12.0/jumpy-v0.12.0-aarch64-apple-darwin.tar.gz.sha256"
@@ -1006,7 +1006,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 13,
+        "download_count": 14,
         "created_at": "2024-04-22T06:31:14Z",
         "updated_at": "2024-04-22T06:31:14Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.12.0/jumpy-v0.12.0-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -1349,7 +1349,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 14,
+        "download_count": 15,
         "created_at": "2024-03-26T03:26:26Z",
         "updated_at": "2024-03-26T03:26:26Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.11.2/jumpy-v0.11.2-aarch64-apple-darwin.tar.gz.sha256"
@@ -1421,7 +1421,7 @@
         "state": "uploaded",
         "size": 65,
         "digest": null,
-        "download_count": 13,
+        "download_count": 14,
         "created_at": "2024-03-26T03:26:23Z",
         "updated_at": "2024-03-26T03:26:23Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.11.2/jumpy-v0.11.2-aarch64-unknown-linux-gnu.tar.gz.sha256"
