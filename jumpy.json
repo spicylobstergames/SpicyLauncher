@@ -284,7 +284,7 @@
         "state": "uploaded",
         "size": 36673474,
         "digest": null,
-        "download_count": 502,
+        "download_count": 507,
         "created_at": "2024-09-11T23:09:04Z",
         "updated_at": "2024-09-11T23:09:05Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.12.2/jumpy-v0.12.2-x86_64-pc-windows-msvc.zip"
@@ -1788,7 +1788,7 @@
         "state": "uploaded",
         "size": 34187656,
         "digest": null,
-        "download_count": 12,
+        "download_count": 13,
         "created_at": "2024-03-26T00:52:13Z",
         "updated_at": "2024-03-26T00:52:14Z",
         "browser_download_url": "https://github.com/fishfolk/jumpy/releases/download/v0.11.1/jumpy-v0.11.1-aarch64-unknown-linux-gnu.tar.gz"
